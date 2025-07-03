@@ -1,4 +1,4 @@
-# v25.07.01
+# v25.07.03
 
 - Updated to v13 support.
   - Future versions will support the current and previous version of Foundry VTT (e.g. v14 and v13).
