@@ -1,3 +1,7 @@
+# v25.07.09
+
+- Fixed encounter macros for v13.
+
 # v25.07.03
 
 - Updated to v13 support.
