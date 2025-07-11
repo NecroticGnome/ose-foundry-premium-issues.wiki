@@ -7,6 +7,6 @@
   - Halls of the Blood King
   - Holy Mountain Shaker
   - The Hole in the Oak
-  - The Incadescent Grottoes
+  - The Incandescent Grottoes
   - The Isle of the Plangent Mage
   - Winter's Daughter
