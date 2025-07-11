@@ -1,3 +1,8 @@
+# v25.07.11
+
+- Fixed table styling within the rules compendiums.
+  - Thank you dpezet for the report.
+
 # v25.07.09
 
 - Fixed encounter macros for v13.
