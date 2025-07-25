@@ -1,3 +1,9 @@
+# v25.07.25
+
+- Added artwork and tokens for over 150 monsters.
+- Added a copy of the Player's Tome and Referee's Tome PDFs to the module.
+- Styling updated to journals to improve legibility.
+
 # v25.07.11
 
 - Fixed table styling within the rules compendiums.
