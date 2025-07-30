@@ -1,3 +1,16 @@
+# v25.07.30
+
+The Isle of the Plangent Mage:
+- Added missing floor 2 map
+
+Added PDFs of each adventure (bundled within the Journal Entries), updated token images, and rebuilt for v13:
+- Halls of the Blood King
+- Holy Mountain Shaker
+- The Hole in the Oak
+- The Incandescent Grottoes
+- The Isle of the Plangent Mage
+- Winter's Daughter
+
 # v25.07.11
 
 - Re-packaged the following premium modules to update their hosting. No content changes were made.
