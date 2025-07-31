@@ -1,3 +1,7 @@
+# v25.07.30
+
+- Improved wording to help explain where the PDFs are located.
+
 # v25.07.25
 
 - Added artwork and tokens for over 150 monsters.
