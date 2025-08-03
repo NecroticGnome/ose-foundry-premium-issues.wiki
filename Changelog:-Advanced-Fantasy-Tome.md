@@ -1,3 +1,8 @@
+# v25.08.03
+
+- Fixed heading alignment and double entry in player's tome (Issue [#1](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/1)).
+- Added pdf links in table of contents entries.
+
 # v25.07.30
 
 - Improved wording to help explain where the PDFs are located.
