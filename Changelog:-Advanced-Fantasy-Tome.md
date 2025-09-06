@@ -1,3 +1,8 @@
+# v25.09.06
+
+- Fixed extra entry in the Monster subtable (Issue [#2](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/2)).
+- Fixed Half-Elf ability Infravision - Darkness link (Issue [#3](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/3)).
+
 # v25.08.03
 
 - Fixed heading alignment and double entry in player's tome (Issue [#1](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/1)).
