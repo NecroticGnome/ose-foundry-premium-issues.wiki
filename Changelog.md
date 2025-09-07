@@ -1,3 +1,9 @@
+# v25.09.08
+
+Carcass Crawler Issue One
+- Updated formatting, fixed typos, added references/links and associated updates for Foundry VTT v13.
+- Added PDF copy to journal entry.
+
 # v25.07.30
 
 The Isle of the Plangent Mage:
