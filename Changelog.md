@@ -1,7 +1,7 @@
 # v25.09.08
 
 Carcass Crawler Issue One
-- Updated formatting, fixed typos, added references/links and associated updates for Foundry VTT v13.
+- Updated formatting, fixed typos, added references/links to the premium module, and associated updates for Foundry VTT v13.
 - Added PDF copy to journal entry.
 
 # v25.07.30
