@@ -1,3 +1,10 @@
+# v25.09.11
+
+Carcass Crawler Issue One
+
+- Fixed several typos and references.
+  - Thanks to Juppstein for the report [#5](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/5)
+
 # v25.09.08
 
 Carcass Crawler Issue One
