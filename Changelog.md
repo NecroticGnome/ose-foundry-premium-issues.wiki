@@ -1,3 +1,72 @@
+# v25.09.21
+
+### Advanced Fantasy Tome
+
+- Added default item slots to adventuring gear to better support Carcass Crawler Issue Two - Item Based Encumbrance.
+- Fixed equipment reference link for Thieves Tools within the Character Classes journal entry.
+- Added monster artwork by Frank Scacalossi (https://youseethis.blog/tokens/) for the following monsters, bringing the total number to over 200:
+  - Beetle, Tiger
+  - Black Pudding
+  - Board
+  - Buccaneer (2 variants)
+  - Caecilia
+  - Camel
+  - Cave Locust
+  - Chimera
+  - Cockatrice
+  - Dryad (3 variants)
+  - Fish, Giant Bass
+  - Giant, Hill
+  - Giant, Stone
+  - Gnoll (2 variants)
+  - Golem, Bronze
+  - Golem, Clay
+  - Golem, Flesh
+  - Golem, Wood
+  - Green Slime
+  - Grey Ooze
+  - Hag, Sea
+  - Hippogriff
+  - Invisible Stalker
+  - Leech, Giant
+  - Lizard, Chameleon
+  - Lizard, Draco
+  - Lizard, Gecko
+  - Lizard, Tuatara
+  - Lycanthrope, Werebear
+  - Lycanthrope, Wereboar
+  - Lycanthrope, Weretiger
+  - Lycanthrope, Werewolf
+  - Merchant (2 variants)
+  - Neanderthal
+  - Neanderthal Leader
+  - Nixie
+  - Rat, Giant
+  - Rat, Normal
+  - Shrew, Giant
+  - Veteran (2 variants)
+
+### Carcass Crawler Issue One
+- Fixed Goblin Race Ability "Resilience" [#6](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/6)
+- Adjusted d6 thief skill rolls. [#7](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/7)
+  - The following skills are hidden rolls by default now:
+    - Hear noise
+    - Hide in shadows
+    - Move silently
+    - Pick pockets
+
+### Carcass Crawler Issue Two
+- New classes and races: Two new elf variants. The phase elf and the wood elf.
+- Item-based encumbrance system showing equipped and packed weights.
+- Town services: Guidelines and prices for inns, jewellers, money changers, and traders.
+- Hiring retainers: Tables and extra guidelines for locating and hiring retainers.
+- Quick equipment: A set of tables for expediting character creation by randomly selecting starting gear.
+- Energy weapons: Complete rules for introducing high-tech energy blades and guns into your game.
+- Snake cult monsters: 8 brand new monsters: creepy undead, guardian constructs, and devious serpents.
+- The tomb of Aum-Pharath: A level 3-5 mini-adventure in the trap-filled ruins of a snake cult temple.
+- Adjudicating traps: Advice and optional guidelines for making traps a fun and engaging part of the game.
+- Full PDF is included (since v25.09.21) for access within the Foundry VTT compendium or via your filesystem.
+
 # v25.09.11
 
 Carcass Crawler Issue One
