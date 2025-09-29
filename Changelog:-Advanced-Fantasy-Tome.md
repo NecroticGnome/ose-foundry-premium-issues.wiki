@@ -1,3 +1,17 @@
+# v25.09.29
+- Added more monster artwork by Frank Scacalossi (https://youseethis.blog/tokens/) for the following monsters:
+  - Bear, Grizzly
+  - Brigand (2 variants)
+  - Bugbear
+  - Centipede, Giant
+  - Cyclops
+  - Griffon
+  - Noble (2 variants)
+  - Normal Human (3 variants)
+  - Pirate (2 variants)
+  - Revenant
+  - Wight
+
 # v25.09.06
 
 - Fixed extra entry in the Monster subtable (Issue [#2](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/2)).
