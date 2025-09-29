@@ -12,6 +12,52 @@
   - Revenant
   - Wight
 
+# v25.09.21
+
+- Added default item slots to adventuring gear to better support Carcass Crawler Issue Two - Item Based Encumbrance.
+- Fixed equipment reference link for Thieves Tools within the Character Classes journal entry.
+- Added monster artwork by Frank Scacalossi (https://youseethis.blog/tokens/) for the following monsters, bringing the total number to over 200:
+  - Beetle, Tiger
+  - Black Pudding
+  - Board
+  - Buccaneer (2 variants)
+  - Caecilia
+  - Camel
+  - Cave Locust
+  - Chimera
+  - Cockatrice
+  - Dryad (3 variants)
+  - Fish, Giant Bass
+  - Giant, Hill
+  - Giant, Stone
+  - Gnoll (2 variants)
+  - Golem, Bronze
+  - Golem, Clay
+  - Golem, Flesh
+  - Golem, Wood
+  - Green Slime
+  - Grey Ooze
+  - Hag, Sea
+  - Hippogriff
+  - Invisible Stalker
+  - Leech, Giant
+  - Lizard, Chameleon
+  - Lizard, Draco
+  - Lizard, Gecko
+  - Lizard, Tuatara
+  - Lycanthrope, Werebear
+  - Lycanthrope, Wereboar
+  - Lycanthrope, Weretiger
+  - Lycanthrope, Werewolf
+  - Merchant (2 variants)
+  - Neanderthal
+  - Neanderthal Leader
+  - Nixie
+  - Rat, Giant
+  - Rat, Normal
+  - Shrew, Giant
+  - Veteran (2 variants)
+
 # v25.09.06
 
 - Fixed extra entry in the Monster subtable (Issue [#2](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/2)).
