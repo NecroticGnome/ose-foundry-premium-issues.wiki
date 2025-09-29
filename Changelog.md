@@ -1,3 +1,14 @@
+# v25.09.29
+
+### Carcass Crawler Issue Three
+- **New classes**: Five new character classes. The beast master, the dragonborn, the mutoid, the mycelian, and the tiefling.
+- **New races**: Four new character races for Advanced Fantasy games. The dragonborn, the mutoid, the mycelian, and the tiefling.
+- **Expanded adventuring gear**: 40 new adventuring gear items to increase adventuring options and character customisation.
+- **Expanded armour and weapons**: 7 new weapons and 5 new types of armour, inspired by types available in the 1970s Advanced 1st Edition rules and the 1984 Companion rules.
+- **Woodland monsters**: 8 brand new monsters that lurk in the deep, shadowed glades and sacred groves of ancient forests beyond civilized lands.
+- **Monster creation guidelines**: Referee guidelines for creating new monsters for Old-School Essentials games. Keep the game fresh (and players on their toes) by devising your own new horrors and foes.
+- Full PDF is included (since v25.09.29) for access within the Foundry VTT compendium or via your filesystem.
+
 # v25.09.21
 
 ### Advanced Fantasy Tome
