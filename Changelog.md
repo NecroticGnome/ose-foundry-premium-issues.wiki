@@ -1,3 +1,28 @@
+# v25.10.13
+
+### Carcass Crawler Issue Four
+
+- **New classes**: Three new character classes. The arcane bard, the halfling hearthsinger, and the halfling reeve.
+- **Deities of Law, Neutrality, and Chaos**: Four example religions, including new spells available to adherents.
+- **Terrors of the dark**: 8 new monsters of the deep places of the earth.
+- **Grimoires**: A selection of arcane grimoires and new spells.
+- **Strange brews**: Additional details on brewing, purchasing, sampling, and describing potions.
+- **Noximander's Cave**: A short adventure set in the lair of a shadowmancer.
+- Full PDF is included (since v25.10.13) for access within the Foundry VTT compendium or via your filesystem.
+
+### The Hole In The Oak
+
+- Fixed several broken icon references.
+
+### Halls Of The Blood King
+
+- Fixed several broken icon references.
+
+### Carcass Crawler Issue Two
+
+- Fixed several broken links/references within Journals and Abilities.
+  - Thank you PXR5 for the report in [#9](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/9).
+
 # v25.09.29
 
 ### Carcass Crawler Issue Three
