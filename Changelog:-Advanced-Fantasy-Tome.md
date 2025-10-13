@@ -1,3 +1,12 @@
+# v25.10.13
+- Split the "Control" potion into individual potions (Animal, Dragon, Giant, Human, Plant, Undead).
+- Fixed several broken links/references within Journals and Abilities.
+- Added a Monster Statblock Importer.
+  - This allows you to copy/paste a Monster Statblock from your PDF and create an appropriate Actor.
+  - Enabled in Settings (disabled by default).
+  - It intentionally does not handle every case, but should save you significant time. Double check the output and adjust manually as required.
+<img height="480" alt="ose-monster-importer-dragon-turtle" src="https://github.com/user-attachments/assets/6c352f0e-890c-4d6a-b46b-e01a448ed8bc" />
+
 # v25.09.29
 - Added more monster artwork by Frank Scacalossi (https://youseethis.blog/tokens/) for the following monsters:
   - Bear, Grizzly
