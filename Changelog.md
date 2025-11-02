@@ -1,3 +1,21 @@
+# v25.11.02
+
+### The Hole in the Oak
+- Updated included PDF to v2025-08.
+- Updated adventure in line with PDF updates, including several parts missing from the original conversion.
+
+### Carcass Crawler Issue One
+- Added class data integration for the [OSR Character Builder](https://foundryvtt.com/packages/osr-character-builder) module.
+
+### Carcass Crawler Issue Two
+- Added class data integration for the [OSR Character Builder](https://foundryvtt.com/packages/osr-character-builder) module.
+
+### Carcass Crawler Issue Three
+- Added class data integration for the [OSR Character Builder](https://foundryvtt.com/packages/osr-character-builder) module.
+
+### Carcass Crawler Issue Four
+- Added class data integration for the [OSR Character Builder](https://foundryvtt.com/packages/osr-character-builder) module.
+
 # v25.10.18
 
 ### Carcass Crawler Issue Four
