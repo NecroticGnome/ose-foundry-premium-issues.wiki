@@ -1,3 +1,7 @@
+# v25.11.02
+- Improved Statblock Importer.
+  - Maintain text input (caret) position when typing within the text field.
+
 # v25.10.13
 - Split the "Control" potion into individual potions (Animal, Dragon, Giant, Human, Plant, Undead).
 - Fixed several broken links/references within Journals and Abilities.
