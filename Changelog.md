@@ -1,3 +1,25 @@
+# v25.11.17
+
+### Carcass Crawler Issue One
+
+- Adjusted class progression and ability tables styles to make them easier to read.
+- Thank you Rytgar for several quality of life updates and corrections to the content.
+
+### Carcass Crawler Issue Two
+
+- Adjusted class progression and ability tables styles to make them easier to read.
+- Thank you Rytgar for several quality of life updates and corrections to the content.
+
+### Carcass Crawler Issue Three
+
+- Adjusted class progression and ability tables styles to make them easier to read.
+- Thank you Rytgar for several quality of life updates and corrections to the content.
+
+### Carcass Crawler Issue Four
+
+- Adjusted class progression and ability tables styles to make them easier to read.
+- Thank you Rytgar for several quality of life updates and corrections to the content.
+
 # v25.11.02
 
 ### The Hole in the Oak
