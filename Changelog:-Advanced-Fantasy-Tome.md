@@ -1,3 +1,9 @@
+# v25.11.17
+- Added monster artwork by Jerry Boucher, and Juan Ochoa.
+  - All actors in the premium module now have artwork, other than the Serpentine Owl (from the Figurines of Wondrous Power), and the Tornado.
+- Adjusted class progression and ability tables styles to make them easier to read.
+- Thank you Rytgar for several quality of life updates and corrections to the content.
+
 # v25.11.02
 - Improved Statblock Importer.
   - Maintain text input (caret) position when typing within the text field.
