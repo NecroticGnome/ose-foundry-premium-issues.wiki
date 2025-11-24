@@ -1,3 +1,7 @@
+# v25.11.24
+- Added monster artwork by Juan Ochoa for the Serpentine Owl (from the Figurines of Wondrous Power), and the Tornado. Replaced the artwork for the Air Elemental.
+  - All actors in the premium module now have artwork.
+
 # v25.11.17
 - Added monster artwork by Jerry Boucher, and Juan Ochoa.
   - All actors in the premium module now have artwork, other than the Serpentine Owl (from the Figurines of Wondrous Power), and the Tornado.
