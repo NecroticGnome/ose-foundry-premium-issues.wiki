@@ -1,4 +1,10 @@
+# v25.11.25
+This release is a repacked release of v25.11.24 as that version was missing files.
+- Added monster artwork by Juan Ochoa for the Serpentine Owl (from the Figurines of Wondrous Power), and the Tornado. Replaced the artwork for the Air Elemental.
+  - All actors in the premium module now have artwork.
+
 # v25.11.24
+This release is replaced by v25.11.25.
 - Added monster artwork by Juan Ochoa for the Serpentine Owl (from the Figurines of Wondrous Power), and the Tornado. Replaced the artwork for the Air Elemental.
   - All actors in the premium module now have artwork.
 
