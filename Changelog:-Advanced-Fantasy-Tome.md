@@ -1,3 +1,10 @@
+# v25.12.16
+Minor fixes were made to the following monsters:
+- Invisibly Stalker
+  - Now correctly has 1,200 XP (previously was 1).
+- Tornado
+  - Added missing "Harm Flying Creatures" ability.
+
 # v25.11.25
 This release is a repacked release of v25.11.24 as that version was missing files.
 - Added monster artwork by Juan Ochoa for the Serpentine Owl (from the Figurines of Wondrous Power), and the Tornado. Replaced the artwork for the Air Elemental.
