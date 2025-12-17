@@ -1,6 +1,6 @@
 # v25.12.16
 Minor fixes were made to the following monsters:
-- Invisibly Stalker
+- Invisible Stalker
   - Now correctly has 1,200 XP (previously was 1).
 - Tornado
   - Added missing "Harm Flying Creatures" ability.
