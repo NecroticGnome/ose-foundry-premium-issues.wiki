@@ -1,3 +1,7 @@
+# v26.01.03
+- Drow and Half-Drow now have the correct formula for Detect Secret Doors.
+  - Thank you apewall for the [report](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/14).
+
 # v25.12.16
 Minor fixes were made to the following monsters:
 - Invisible Stalker
