@@ -1,3 +1,9 @@
+# v26.01.03
+
+### Carcass Crawler Issue Two
+- Zombie Snake-Prietess' are now able to correctly roll their tail and constriction attacks.
+  - Thank you gruszczy for the [report](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/16).
+
 # v25.11.17
 
 ### Carcass Crawler Issue One
