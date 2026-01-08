@@ -4,6 +4,78 @@
 - Zombie Snake-Prietess' are now able to correctly roll their tail and constriction attacks.
   - Thank you gruszczy for the [report](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/16).
 
+### Carcass Crawler Issue Five - New Release
+
+- **New classes and races**: Two new character classes and races. The changeling and the ratling.
+- **Expanded poisons**: Additional descriptive details around the 9 standard poison types, plus 11 new poison types.
+- **Weapon materials**: Rules for weapons of enhanced or weaker materials (e.g. silver, bone, bronze).
+- **Magic swords**: Tables and minor magical quirks to add flavour to the bog-standard sword +1.
+- **Cantrips**: Minor magicks practiced by apprentice arcane spell casters.
+- **Level 0 characters**: Rules for rolling up level 0 "normal human" characters, either for NPC retainers or for use in funnel adventures. Complete with tables of backgrounds and names.
+- **Lake and river monsters**: 8 new monsters that lurk in freshwater rivers and lakes.
+- **Up Chaos River**: A short adventure where PCs must travel up a chaos-infested river to save the local village. Suitable for use as a funnel adventure for a group of level 0 characters.
+- Full PDF is included for access within the Foundry VTT compendium or via your filesystem.
+
+### Adventure Anthology I - New Release
+
+Four short adventures for Old-School Essentials, taking adventurers from disease-ridden sewers and bejeweled vaults, to sinister temples and to the deep void of space.
+
+  - **The Jeweler’s Sanctum (level 1–3)**: Delve into the abandoned workshop of a jeweler-magician.
+  - **Curse of the Maggot God (level 2–3)**: Brave the sewer lair of a maggot-worshiping heretic.
+  - **The Sunbathers (level 3)**: Uncover the dark secrets of the accursed temple of Lethe.
+  - **The Comet That Time Forgot (level 9+)**: Escape from a doomed comet hurtling through space.
+
+***
+
+- All adventures are keyed in a quick-reference, bullet point format.
+- Maps with monster tokens, walls, and lighting pre-assembled, ready for immediate play.
+- Full PDF of the adventure anthology is included for access within the Foundry VTT compendium or via your filesystem.
+
+### Adventure Anthology II - New Release
+
+Four short adventures for Old-School Essentials, each crafted by a leading old-school writer. PCs’ search for gold and glory will take them from musty barrow mounds and gnomish shrines, to sinister cathedrals and accursed stepwells.
+
+  - **Barrow of the Bone Blaggards (level 1–3)**: Unearth the necromantic secrets of a freshly opened barrow mound. Written by Chance Dudinack, illustrated by Letty Wilson.
+  - **Shrine of the Oozing Serpent (level 1–3)**: Delve into the slime-filled lair of a grease dragon and her amphibious minions. Written by Nate Treme, illustrated by Peter Pagano.
+  - **Cathedral of the Crimson Death (level 4–6)**: Defeat an evil death cult and their plans for necrotic world domination. Written by Diogo Nogueira, illustrated by Justine Jones.
+  - **The Ravener’s Ghat (level 6–8)**: Explore the accursed ruins of an ancient rakshasa’s temple. Written by Brian Yaksha, illustrated by Sajan Rai.
+
+***
+
+- All adventures are keyed in a quick-reference, bullet point format.
+- Maps with monster tokens, walls, and lighting pre-assembled, ready for immediate play.
+- Full PDF of the adventure anthology is included for access within the Foundry VTT compendium or via your filesystem.
+
+### Quick Delve 1: Milk - New Release
+
+A phantasmagoric dungeon crawl for characters of 2nd to 4th level.
+
+  - Designed for 1–2 sessions of play. Perfect for side quests, one-shots, and conventions.
+  - Easily integrated into any campaign.
+  - Ready to play with minimal prep. One page of background, some hooks, notes on important NPCs and factions, and then into the adventure!
+  - Easy-to-read area descriptions.
+
+***
+
+- Keyed in a quick-reference, bullet point format.
+- Map with monster tokens, walls, and lighting pre-assembled, ready for immediate play.
+- Full PDF of the adventure anthology is included for access within the Foundry VTT compendium or via your filesystem.
+
+### Quick Delve 2: The Grotesques' Grotto - New Release
+
+_When an earthquake unseals the long-buried temple of the wild god Iakos, whispers of visions and ancient treasure draw witch hunters and adventurers alike. Four royal witch hunters entered and never returned. Now the way lies open. Dare characters brave the delirium-haunted ruin, discover the witch hunters’ fate, and claim what lies within?_
+
+  - A Quick Delve adventure designed for 1–2 sessions of play, perfect for side quests, one-shots, and conventions!
+  - Suitable for around six characters of 2nd–4th level.
+  - Easily integrated into any campaign.
+  - Ready to play with minimal prep.
+
+***
+
+  - Keyed in a quick-reference, bullet point format.
+  - Map with monster tokens, walls, and lighting pre-assembled, ready for immediate play.
+  - Full PDF of the quick delve is included for access within the Foundry VTT compendium or via your filesystem.
+
 # v25.11.17
 
 ### Carcass Crawler Issue One
