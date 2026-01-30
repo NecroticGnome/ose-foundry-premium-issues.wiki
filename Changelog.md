@@ -1,3 +1,17 @@
+# v26.01.30
+
+### Carcass Crawler Issue Six - New Release
+
+- **New classes**: Two new dwarf demihuman classes: the dwarf brewmaster and dwarf runesmith.
+- **Deities and cults**: New deities commonly worshipped by dwarf adventurers, including unique spells for their clerics: Assedh, the Rich God; Barg, Lord of Crushing Earth; Ghredga, Lady of Sanctuary.
+- **Taverns and inns**: Detailed establishments to drop right into your games.
+- **Tavern games**: Simple rules for three common tavern games, along with guidelines for contests of strength, wits, and more.
+- **Dungeon flora**: 20 weird plants and fungi that thrive in the Mythic Underworld.
+- **Dungeon mounts**: 4 new monsters that can be trained as subterranean mounts.
+- **Elemental monsters**: 8 new elemental monsters.
+- **The Tavern of Elemental Evil**: A mid-level short adventure by Brad Kerr, set in a malfunctioning magical forge complex that lies long-forgotten in a tavern cellar.
+- Full PDF is included for access within the Foundry VTT compendium or via your filesystem.
+
 # v26.01.03
 
 ### Carcass Crawler Issue Two
