@@ -1,3 +1,11 @@
+# v26.02.08
+
+### Carcass Crawler Issue Six
+
+- Fixed several broken links within Journals.
+- Removed the redundant/empty Tables compendium.
+  - Thank you Mad8eo on discord for the reports.
+
 # v26.01.30
 
 ### Carcass Crawler Issue Six - New Release
