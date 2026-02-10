@@ -3,10 +3,12 @@
 ### Carcass Crawler Issue 5
 
 - Fixed several references that were preventing the third-party [Character Builder](https://foundryvtt.com/packages/osr-character-builder) from being able to create classes from this module.
+  - Thank you Mad7eo for the report.
 
 ### Carcass Crawler Issue 6
 
 - Fixed several references that were preventing the third-party [Character Builder](https://foundryvtt.com/packages/osr-character-builder) from being able to create classes from this module.
+  - Thank you Mad7eo for the report.
 
 # v26.02.08
 
