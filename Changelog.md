@@ -1,3 +1,24 @@
+# v26.03.01
+
+### Quick Delve 3: Against the Horselod - New Release
+
+_A cruel warlord hoards horses and power at the edge of the wilds. His castle brims with treasure, terror, and twisted secrets. Can players infiltrate the Horselord’s stronghold, overcome its treacherous occupants, and liberate the borderlands from this tyrant’s reign?_
+
+A stronghold infiltration scenario for characters of 5th to 7th level.
+
+  - Designed for 1–2 sessions of play. Perfect for side quests, one-shots, and conventions.
+  - Easily integrated into any campaign.
+  - Ready to play with minimal prep. One page of background, some hooks, notes on important NPCs and factions, and then into the adventure!
+  - Easy-to-read area descriptions.
+
+***
+
+- Keyed in a quick-reference, bullet point format.
+- Map with monster tokens, walls, and lighting pre-assembled, ready for immediate play.
+- Full PDF of the adventure is included for access within the Foundry VTT compendium or via your filesystem.
+
+Content warning: Cruelty to horses.
+
 # v26.02.10
 
 ### Carcass Crawler Issue 5
