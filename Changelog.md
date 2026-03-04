@@ -1,6 +1,12 @@
+# v26.03.04
+
+### Quick Delve 3: Against the Horselord
+
+- Updated "Random Happenings" rolltable formula and description to better reflect it requiring a 1d6 roll, with manual adjustments based on the adventure.
+
 # v26.03.01
 
-### Quick Delve 3: Against the Horselod - New Release
+### Quick Delve 3: Against the Horselord - New Release
 
 _A cruel warlord hoards horses and power at the edge of the wilds. His castle brims with treasure, terror, and twisted secrets. Can players infiltrate the Horselord’s stronghold, overcome its treacherous occupants, and liberate the borderlands from this tyrant’s reign?_
 
