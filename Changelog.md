@@ -1,3 +1,16 @@
+# v26.04.13
+
+### Rogues Gallery I - New Release
+
+_A selection of 21 pre-generated 1st level characters for use in all old-school campaigns. Perfect for one-shots or for quickly introducing new players._
+
+- **Character types**: Cleric, dwarf, elf, fighter, halfling, magic-user, thief — one of each alignment (Lawful, Neutral, Chaotic).
+- **Character portraits**: All characters are illustrated by the fabulous Sam Mameli (aka Skullboy).
+- **Inspiring character backgrounds**: Includes notes on each character’s history and quirks, for role-playing inspiration.
+- **Full equipment**: All characters are equipped ready for adventure, with a full complement of arms, adventuring gear, and flavourful personal oddments.
+- **Class abilities**: Each sheet also notes the class abilities of the character, for easy reference.
+- **PDF designed for home printing**: Print off just the characters you need—one per page.
+
 # v26.03.04
 
 ### Quick Delve 3: Against the Horselord
