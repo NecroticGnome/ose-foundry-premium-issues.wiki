@@ -1,3 +1,7 @@
+# v26.05.12
+- Fixed deprecated calls in v14 when utilising Class Data as part of the Character Builder.
+  - Thank you RabidOwlbear for the [report](https://github.com/NecroticGnome/ose-foundry-core/issues/149).
+
 # v26.01.03
 - Drow and Half-Drow now have the correct formula for Detect Secret Doors.
   - Thank you apewall for the [report](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/14).
