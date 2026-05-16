@@ -1,3 +1,21 @@
+# v26.05.16
+- Fixed several content issues:
+  - Journal references:
+    - Halfling - Removed reference to Phase Elf details.
+    - Magic-User - Removed reference to Illusionist.
+  - Spells:
+    - Cleric - Cause Fear - Range
+    - Cleric - Cause Light Wounds - Description
+    - Cleric - Light - Description
+    - Cleric - Quest - Duration
+    - Druid - Heat Metal - Description
+    - Druid - Obscuring Mist - Range
+    - Illusionist - Impersonation - Range
+    - Illusionist - Vision - Duration and Range
+    - Magic-User - Hold Portal - Duration
+    - Magic-User - Charm Monster - Description
+  - Huge thank you to ChenQTYF for the [report](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/18).
+
 # v26.05.12
 - Fixed deprecated calls in v14 when utilising Class Data as part of the Character Builder.
   - Thank you RabidOwlbear for the [report](https://github.com/NecroticGnome/ose-foundry-core/issues/149).
