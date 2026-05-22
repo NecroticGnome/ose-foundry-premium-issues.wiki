@@ -1,3 +1,7 @@
+# v26.05.22
+- Apply v14 patch to v13 to fix race condition which would sometimes prevent the canvas from rendering.
+- Removed accidental inline styling from descriptions which conflicted with v14 default styling, often making the text "invisible".
+
 # v26.05.16
 - Fixed several content issues:
   - Journal references:
