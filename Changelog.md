@@ -1,3 +1,31 @@
+# v26.07.23
+
+
+### Hole in the Oak
+
+**Fixed stat-block HP**
+- River Ghoul: `1d8` -> `2d8`, HP `20` -> `9`
+- Spectral Hunter: `1d8` -> `2d8`
+
+**Token HP rolls - specified the monster health**
+- Caged Mutant
+- Enchanted Sheep Skull
+- Giant Fire Beetle
+- Giant Tuatara Lizard
+- Sheep-Headed Faun
+- Sodden Ghoul
+- Troglodyte
+- Upholstered Chair
+
+Added Spectral Hunter and Hound tokens beside `13. The Hunter` as a reminder of the random encounter.
+
+Thank you Topdecker for the report.
+
+### The Incandescent Grottoes
+
+- Red-Cap Monkeys no longer require a save vs paralysis.
+  - Thank you abacus-tabletop-games for the report.
+
 # v26.04.13
 
 ### Rogues Gallery I - New Release
