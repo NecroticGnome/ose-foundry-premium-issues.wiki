@@ -1,3 +1,7 @@
+# v26.08.02
+- When using OSR Character Builder, use the Premium Game abilities as they are more feature complete.
+  - Thank you SeanScoil for the [report](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/20).
+
 # v26.05.24
 - Compendium packs which were missing in v26.05.22 are back and showing correctly again.
 
