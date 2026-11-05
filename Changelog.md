@@ -1,5 +1,77 @@
-# v26.07.23
+# v26.11.05
 
+Carcass Crawler Issues 1-6, Rogues Gallery I, Quick Delve 4 and The Incandescent Grottoes now require v3.1.0 or later of the [Old-School Essentials game system](https://foundryvtt.com/packages/ose).
+
+### Quick Delve 4: Shadows and Flesh - New Release
+
+_The shattered remains of the arch-wizard Rakius's tower have long stood silent—until now. Gnoll fugitives seeking refuge have unwittingly unleashed the restless horrors that linger in the ruin. Can players unravel the wizard's forgotten doom and escape his labs with arcane treasures and their souls intact?_
+
+- Map with monster tokens, walls, and lighting pre-assembled, ready for immediate play.
+- Full PDF of the adventure is included for access within the Foundry VTT compendium or via your filesystem.
+
+### Quick Delve 1: Milk
+
+- Corrected monster stats:
+  - Dwarf: alignment `Lawful or Neutral` -> `Neutral`, removed the treasure table and number appearing.
+  - Merchant: alignment `Neutral` -> `Chaotic`, morale `Varies` -> `4`, treasure `350gp total`, removed the treasure table and number appearing.
+  - Skeleton: removed number appearing.
+- Removed the accidental Blood Moon event wording.
+- Fixed description styling.
+
+### Quick Delve 2: The Grotesques' Grotto
+
+- Removed the accidental Blood Moon event wording.
+
+### Quick Delve 3: Against the Horselord
+
+- Gems and jewellery are now marked as treasure.
+- Monster treasure now links to the treasure tables.
+
+### Rogues Gallery I
+
+- Converted to race/class items.
+- Added a File Location page to the PDF journal.
+- Removed a duplicate copy of the PDF, reducing the download size.
+- Fixed description styling.
+
+### Carcass Crawler Issues 1-6
+
+- Converted to race/class items.
+- Hephaestan (Issue 1) corrected save values at levels 7-10.
+- Cantrips (Issue 5) can be cast without requiring spell slots. Also improved the interaction of cantrips and Level 0 characters.
+- Level 0 characters (Issue 5) now keep the higher HP value when levelling up to 1.
+- Ratling (Issue 5) corrected to "After Reaching 8th Level".
+- Runesmith (Issue 6) corrected Hit Die d6 -> d8.
+- Monster treasure now links to the treasure tables (Issues 2-6).
+- Fixed several minor typos, font colour issues and description styling.
+
+### Adventure Anthology 1
+
+- Monster treasure now links to the treasure tables.
+- Fixed several font colour issues.
+
+### Adventure Anthology 2
+
+- Monster treasure now links to the treasure tables.
+- Fixed several font colour issues and description styling.
+
+### Halls of the Blood King, Winter's Daughter
+
+- Fixed description styling.
+- Standardised apostrophes in journal page names.
+
+### Holy Mountain Shaker
+
+- Monster treasure now links to the treasure tables.
+- Standardised apostrophes in journal page names.
+
+### The Hole in the Oak, The Incandescent Grottoes, The Isle of the Plangent Mage
+
+- Monster treasure now links to the treasure tables.
+- Fixed description styling.
+- Standardised apostrophes (and quotes, in The Isle of the Plangent Mage) in journal page names.
+
+# v26.07.23
 
 ### Hole in the Oak
 
