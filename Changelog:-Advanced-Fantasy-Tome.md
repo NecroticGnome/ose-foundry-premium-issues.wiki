@@ -1,3 +1,20 @@
+# v26.11.05
+Requires v3.1.0 or later of the OSE game system.
+- Updated to the 2026 editions of the Player's and Referee's Books, including the PDFs.
+  - Updated the stat blocks of over 60 monsters to match the 2026 Referee's Book.
+  - Added the Smoke Spirit, with artwork by Chris Huth.
+  - Pirates and Buccaneers now come in leather and chain mail versions.
+- Corrected Assassin XP at levels 12-14.
+- Monsters with multiple treasure lists now list all of them (new feature from the system).
+- Monster treasure now links to the treasure tables, including monsters with multiple treasure types.
+- Improved the Monster Importer:
+  - Supports multiple treasure lists.
+  - Stat blocks with several Hit Dice (e.g. Ankheg, Air Elemental) import one actor per variant.
+  - Supports fixed hit points (e.g. `HD 1hp`).
+- Druid and Illusionist spell lists auto-register with the system.
+- Fixed several minor typos.
+- Fixed description styling.
+
 # v26.08.02
 - When using OSR Character Builder, use the Premium Game abilities as they are more feature complete.
   - Thank you SeanScoil for the [report](https://github.com/NecroticGnome/ose-foundry-premium-issues/issues/20).
