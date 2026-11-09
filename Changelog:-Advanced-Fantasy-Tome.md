@@ -1,3 +1,8 @@
+This is the changelog for the [Premium Game module](https://foundryvtt.com/packages/ose-advancedfantasytome) for Old-School Essentials on Foundry VTT.
+
+# v26.11.10
+- Added the missing Ranger ability Giant Slayer, with built in Active Effects (disabled by default).
+
 # v26.11.05
 Requires v3.1.0 or later of the OSE game system.
 - Updated to the 2026 editions of the Player's and Referee's Books, including the PDFs.
