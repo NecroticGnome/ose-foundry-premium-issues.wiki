@@ -1,4 +1,4 @@
-# v26.22.22
+# v26.11.22
 All modules have been marked as verified on Foundry VTT v14.
 
 - **Carcass Crawler 1:** added Expertise for the optional d6 thief (point-buy) skills. Spend skill points from the character sheet's ⋮ menu. Requires [OSE system](https://foundryvtt.com/packages/ose) v3.4.0.
