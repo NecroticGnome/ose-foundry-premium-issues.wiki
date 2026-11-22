@@ -1,5 +1,8 @@
 This is the changelog for the [Premium Game module](https://foundryvtt.com/packages/ose-advancedfantasytome) for Old-School Essentials on Foundry VTT.
 
+# v26.22.11
+- Improved the Monster Importer. It now shows a warning for relevant fields, handles more PDF copy-paste artefacts, and previews the largest Hit Dice variant.
+
 # v26.11.10
 - Added the missing Ranger ability Giant Slayer, with built in Active Effects (disabled by default).
 
