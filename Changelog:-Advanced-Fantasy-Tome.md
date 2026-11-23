@@ -1,6 +1,9 @@
 This is the changelog for the [Premium Game module](https://foundryvtt.com/packages/ose-advancedfantasytome) for Old-School Essentials on Foundry VTT.
 
-# v26.22.11
+# v26.11.23
+- Added the advanced hit dice values to classes for the Advanced Hit Dice optional rule. Requires v3.5.0 of the OSE system.
+
+# v26.11.22
 - Improved the Monster Importer. It now shows a warning for relevant fields, handles more PDF copy-paste artefacts, and previews the largest Hit Dice variant.
 
 # v26.11.10
