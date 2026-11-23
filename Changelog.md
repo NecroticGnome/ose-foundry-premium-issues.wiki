@@ -1,3 +1,21 @@
+# v26.11.23
+
+## Carcass Crawler 1
+- Higher resolution images.
+- Fixed the Hephaestan level 10 HD: 9d8+2* → 9d6+2*.
+
+## Carcass Crawler 2
+- Higher resolution images.
+- The Tomb of Aum-Pharath scene now uses the players' map without the secret door marker.
+
+## Carcass Crawler 3
+- Minor stat block fixes.
+  - Ghoul-Stag: HP 18 → 14, THAC0 17 [+2] → 16 [+3].
+  - Spell Croaker: HP 14 → 13.
+  - Stick Children: THAC0 19 [+0] → 18 [+1].
+- Higher resolution images.
+- Dragonborn armour: "Any, including shields".
+
 # v26.11.22
 All modules have been marked as verified on Foundry VTT v14.
 
