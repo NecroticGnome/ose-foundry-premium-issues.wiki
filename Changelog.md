@@ -1,3 +1,12 @@
+# v26.12.02
+
+## Carcass Crawler Issue One
+- D6 Thief skills now show on the Thief class row (replacing the default percentage based ones).
+- Adding a d6 Thief skill to a Thief now asks if you want to replace all the skills.
+
+## Carcass Crawler Issue Six
+- Correct the issue number in the module description (it incorrectly said issue five).
+
 # v26.11.23
 
 ## Carcass Crawler 1
