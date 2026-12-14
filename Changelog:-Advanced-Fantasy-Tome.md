@@ -1,5 +1,9 @@
 This is the changelog for the [Premium Game module](https://foundryvtt.com/packages/ose-advancedfantasytome) for Old-School Essentials on Foundry VTT.
 
+# v26.12.14
+- Fixed the Svirfneblin Defensive Bonus requirement.
+- Sling +1 is now Blunt rather than Two-handed.
+
 # v26.11.23
 - Added the advanced hit dice values to classes for the Advanced Hit Dice optional rule. Requires v3.5.0 of the OSE system.
 
