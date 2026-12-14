@@ -1,3 +1,23 @@
+# v26.12.14
+
+## Beneath the Radiant Dome - New Release
+
+_A prismatic-hued dome stands alone atop a desolate, long-forgotten plateau. An open archway beckons wanderers within. In the dungeons beneath, adventurers may plumb caverns haunted by dimensional monstrosities, explore wizard labs warped by ancient magic gone awry, and uncover fabled arcane relics of lost technology. Only the bold and cunning will emerge intact!_
+
+A science-fantasy dungeon adventure for characters of 4th to 6th level, designed for 6-8 sessions of play.
+
+## Carcass Crawler Issues One, Two and Three
+- Race abilities no longer warn that their own race requirement isn't met (the race references were inconsistant).
+
+## Carcass Crawler Issue Three
+- The Dragonborn Breath Weapon is now an ability.
+  - Using the ability will prompt to aim the area of effect (cloud, cone or line). Hold Shift to aim freely.
+- Adding the Dragonborn race lets you roll for (or choose) a Draconic Bloodline which sets the breath weapon's damage and shape.
+
+## The Incandescent Grottoes
+- Updated a few names for consistency with the OSE Plains of Gnaron setting presented in the OSE Quick-Start.
+- The included PDF has been replaced with the updated version.
+
 # v26.12.02
 
 ## Carcass Crawler Issue One
